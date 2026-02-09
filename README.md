@@ -122,24 +122,24 @@ The skill activates automatically — like a smoke detector, but for bad API cal
 
 ### Version Checker Script
 
-`up-to-date/scripts/check_versions.py` — your dependency reality check:
+`scripts/check_versions.py` — your dependency reality check:
 
 ```bash
 # Check a single npm package
-python3 up-to-date/scripts/check_versions.py npm resend
+python3 scripts/check_versions.py npm resend
 
 # Check ALL package.json dependencies at once (brave choice)
-python3 up-to-date/scripts/check_versions.py npm --all
+python3 scripts/check_versions.py npm --all
 
 # Check a pip package
-python3 up-to-date/scripts/check_versions.py pip requests
+python3 scripts/check_versions.py pip requests
 ```
 
 Output shows status per package: `UP_TO_DATE` (nice), `MINOR_BEHIND` (eh), `MAJOR_BEHIND` (yikes), or `NOT_INSTALLED` (???).
 
 ### Doc URLs Reference
 
-`up-to-date/references/doc-urls.md` — a curated, hand-picked, single-origin table of official API docs and changelogs for 30+ popular packages across email, payments, AI/ML, databases, auth, cloud, analytics, and frameworks. We went to the farmers market of documentation so you don't have to.
+`references/doc-urls.md` — a curated, hand-picked, single-origin table of official API docs and changelogs for 30+ popular packages across email, payments, AI/ML, databases, auth, cloud, analytics, and frameworks. We went to the farmers market of documentation so you don't have to.
 
 ---
 
