@@ -63,25 +63,35 @@ Install it. Let it ride shotgun. It'll tap you on the shoulder before you embarr
 
 ---
 
-## Installation (It's Literally Two Commands)
+## Installation (It's Literally One Command)
 
-### GitHub Copilot (VS Code)
-
-```bash
-# Project-level (just this one special project)
-cp -r up-to-date/ your-project/skills/up-to-date/
-
-# Global (because you have trust issues with ALL your projects, and you should)
-cp -r up-to-date/ ~/.copilot/skills/up-to-date/
-```
-
-### Claude Code
+### Via skills.sh (Recommended — Works Everywhere)
 
 ```bash
-cp -r up-to-date/ your-project/.claude/skills/up-to-date/
+npx skills add LeonMelamud/up-to-date-skill@up-to-date
 ```
 
-That's it. No `npm install` with 847 dependencies. No YAML ritual. No Docker summoning circle. Just copy a folder.
+That's it. Works with any agent platform that supports skills.sh (GitHub Copilot, Claude Code, Cursor, Windsurf, Continue, Cline, Roo, and 20+ others).
+
+### Manual Install
+
+#### GitHub Copilot (VS Code)
+
+```bash
+# Global (recommended)
+git clone https://github.com/LeonMelamud/up-to-date-skill.git ~/.copilot/skills/up-to-date
+
+# Or project-level
+git clone https://github.com/LeonMelamud/up-to-date-skill.git .copilot/skills/up-to-date
+```
+
+#### Claude Code
+
+```bash
+git clone https://github.com/LeonMelamud/up-to-date-skill.git .claude/skills/up-to-date
+```
+
+No `npm install` with 847 dependencies. No YAML ritual. No Docker summoning circle. Just clone a repo (or use the skills CLI).
 
 ---
 
