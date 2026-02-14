@@ -1,25 +1,21 @@
 ---
 name: up-to-date
-description: "MANDATORY when ANY of these appear: (1) writing/editing/refactoring code that calls any third-party SDK, API, or library method, (2) debugging ANY issue where an API call succeeds but the expected side-effect doesn't happen, (3) installing or importing external packages, (4) user reports something 'doesn't work' and the code involves an external service. This skill MUST be loaded BEFORE proposing any fix — never diagnose from memory."
+description: "Fetches and validates current third-party API documentation, checks SDK version compatibility, and verifies correct method signatures and parameter shapes before writing or debugging integration code. Use when writing, editing, or refactoring code that calls any third-party SDK, API, or library method; debugging issues where an API call succeeds but the expected side-effect doesn't happen; installing or importing external packages; or when something 'doesn't work' and the code involves an external service."
+license: MIT
 ---
 
 # Up To Date
 
 ## Rule
 
-**Before writing ANY code that touches an external package or API, fetch the real documentation first.** Never rely on training data — it is stale by definition.
+**Before writing or debugging ANY code that touches an external package or API, fetch the real documentation first.** Training data is stale — the docs are the only source of truth for current API contracts, parameter shapes, and SDK method signatures.
 
-**Before diagnosing ANY bug involving an external service, fetch the real documentation first.** Your first instinct about why something fails is often wrong. The docs will tell you the actual API contract.
+Before proceeding, confirm none of these apply:
+1. Writing or changing an API call without reading current docs
+2. Guessing why an API call silently fails
+3. Proposing a fix based on intuition without verifying the actual API contract
 
-## STOP — Am I About to Violate This Skill?
-
-Before touching code that calls an external service, ask yourself:
-
-1. **Am I about to write or change an API call without reading the current docs?** → STOP. Fetch docs first.
-2. **Am I about to guess why an API call silently fails?** → STOP. Fetch docs first.
-3. **Am I about to propose a fix based on intuition without verifying the actual API contract?** → STOP. Fetch docs first.
-
-If the answer to any of these is yes, you MUST complete the Mandatory Steps below before writing a single line of code.
+If any apply → complete the Mandatory Steps below before writing a single line of code.
 
 ## When This Triggers
 
@@ -97,17 +93,12 @@ Check for mismatches:
 - Build to verify types
 - Test live and **verify the actual downstream effect** — don't just check the HTTP status code. Confirm the resource appears where expected (service dashboard, database, UI). A 200 with a valid-looking response body can still mean nothing happened.
 
-## Why This Matters
+## Common Failure Patterns
 
-These patterns recur across every SDK and API:
-
-### Pattern 1: The 200 OK Trap
-An API deprecates a feature and replaces it with a new one. The old parameter is silently ignored — the call still returns 200 with a valid-looking response, but the resource is orphaned or has no effect. Training data says the old parameter is gone, so the first fix removes it. The second fix adds the correct replacement — but only after fetching real docs. **Two wasted rounds because docs weren't checked first.**
-
-### Pattern 2: Wrong Diagnosis, Wrong Fix
-An SDK method accepts a value but produces no effect. The first guess blames infrastructure (bundler, runtime, imports). The second guess changes the calling pattern. Neither works. **The real cause: the SDK expects the value in a specific format** (wrapper object, factory call, class instance) that differs from the obvious plain value. Fetching docs would have revealed this immediately.
-
-**Rule: when an API call succeeds but the side-effect is missing, your first guess about why is almost always wrong. Fetch the docs.**
+| Pattern | What Happens | Root Cause |
+|---------|-------------|------------|
+| **200 OK Trap** | API returns success, but resource is orphaned/invisible | Deprecated parameter silently ignored — new replacement exists in docs |
+| **Wrong Diagnosis** | Multiple fix attempts blame infrastructure | SDK expects a specific value format (wrapper, factory, class instance) that differs from the plain value |
 
 ## Anti-Patterns
 
