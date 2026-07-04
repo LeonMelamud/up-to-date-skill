@@ -1,6 +1,6 @@
 ---
 name: up-to-date
-description: "Fetches and validates current third-party API documentation, checks SDK version compatibility, and verifies correct method signatures and parameter shapes before writing or debugging integration code. Use when writing, editing, or refactoring code that calls any third-party SDK, API, or library method; debugging issues where an API call succeeds but the expected side-effect doesn't happen; installing or importing external packages; or when something 'doesn't work' and the code involves an external service."
+description: "Use when writing, editing, or refactoring code that calls any third-party SDK, API, or library; installing or importing external packages; debugging when an API call returns success but the expected side-effect doesn't happen; hitting 4xx errors from an external API; or when something 'doesn't work' and the code involves an external service."
 license: MIT
 ---
 
@@ -54,7 +54,7 @@ npm info <pkg> version
 # or: pip index versions <pkg>
 ```
 
-Update if more than 1 major version behind.
+If 1+ major versions behind, read the changelog/migration guide before writing code — current docs may not match the installed version.
 
 ### 2. Fetch Real Docs (pick one or more)
 
@@ -63,7 +63,7 @@ Update if more than 1 major version behind.
 resolve-library-id → query-docs with specific endpoint/method question
 ```
 
-**Browser** (`fetch_webpage`):
+**Web fetch** (`WebFetch` in Claude Code, `fetch_webpage` in Copilot, or your agent's equivalent):
 ```
 Fetch the official API reference page for the specific endpoint or method being used
 ```
@@ -148,9 +148,3 @@ python3 scripts/check_versions.py pip requests
 
 ### `references/doc-urls.md`
 Quick-reference table of official API documentation and changelog URLs for 30+ popular packages (email, payments, AI, databases, auth, cloud, analytics, frameworks). Consult this before searching — the correct URL may already be listed.
-
-## Related Skills
-
-- **dependency-management** — use alongside when resolving version conflicts or managing lockfiles
-- **third-party-integration** — use alongside when implementing the actual integration patterns after verifying docs
-- **api-versioning-strategy** — use when designing your own API's versioning, not checking upstream

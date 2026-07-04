@@ -143,14 +143,6 @@ Output shows status per package: `UP_TO_DATE` (nice), `MINOR_BEHIND` (eh), `MAJO
 
 ---
 
-## Related Skills (The Extended Universe)
-
-- **dependency-management** — for when `up-to-date` finds the mess and you need someone to clean it up
-- **third-party-integration** — for implementing the actual patterns _after_ you've verified the docs like a responsible agent
-- **api-versioning-strategy** — for when you're designing your _own_ API's versioning (different existential crisis)
-
----
-
 ## The Bottom Line
 
 Every day, thousands of AI agents confidently write integration code from memory. Most of it works. Some of it _looks_ like it works. And a terrifying amount of it returns `200 OK` while doing absolutely nothing.

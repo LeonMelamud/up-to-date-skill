@@ -1,13 +1,13 @@
 # Popular Package Documentation URLs
 
-Quick reference for fetching current API docs. Use `fetch_webpage` or browser with these URLs.
+Quick reference for fetching current API docs. Use your agent's web-fetch tool (`WebFetch`, `fetch_webpage`, or equivalent) with these URLs.
 
 ## Email & Communication
 
 | Package | API Docs | Changelog |
 |---------|----------|-----------|
 | resend | https://resend.com/docs/api-reference/introduction | https://resend.com/changelog |
-| sendgrid | https://docs.sendgrid.com/api-reference | https://docs.sendgrid.com/release-notes |
+| sendgrid | https://www.twilio.com/docs/sendgrid/api-reference | https://github.com/sendgrid/sendgrid-nodejs/blob/main/CHANGELOG.md |
 | nodemailer | https://nodemailer.com/about/ | https://github.com/nodemailer/nodemailer/blob/master/CHANGELOG.md |
 | twilio | https://www.twilio.com/docs/usage/api | https://www.twilio.com/changelog |
 
@@ -17,33 +17,33 @@ Quick reference for fetching current API docs. Use `fetch_webpage` or browser wi
 |---------|----------|-----------|
 | stripe | https://docs.stripe.com/api | https://docs.stripe.com/changelog |
 | stripe (Node) | https://github.com/stripe/stripe-node#readme | https://github.com/stripe/stripe-node/blob/master/CHANGELOG.md |
-| paypal | https://developer.paypal.com/docs/api/overview/ | https://developer.paypal.com/changelog/ |
+| paypal | https://developer.paypal.com/api/rest | https://github.com/paypal/paypal-rest-api-specifications/releases |
 
 ## AI / LLM
 
 | Package | API Docs | Changelog |
 |---------|----------|-----------|
-| openai | https://platform.openai.com/docs/api-reference | https://platform.openai.com/docs/changelog |
-| anthropic | https://docs.anthropic.com/en/api | https://docs.anthropic.com/en/docs/about-claude/models |
-| langchain | https://js.langchain.com/docs/ | https://github.com/langchain-ai/langchainjs/blob/main/CHANGELOG.md |
-| ai (Vercel AI SDK) | https://sdk.vercel.ai/docs | https://github.com/vercel/ai/blob/main/CHANGELOG.md |
+| openai | https://developers.openai.com/api/reference/overview | https://developers.openai.com/api/docs/changelog |
+| anthropic | https://platform.claude.com/docs/en/api/overview | https://platform.claude.com/docs/en/about-claude/models/overview |
+| langchain | https://docs.langchain.com/oss/javascript/langchain/overview | https://github.com/langchain-ai/langchainjs/releases |
+| ai (Vercel AI SDK) | https://ai-sdk.dev/docs/introduction | https://github.com/vercel/ai/blob/main/CHANGELOG.md |
 
 ## Databases
 
 | Package | API Docs | Changelog |
 |---------|----------|-----------|
-| prisma | https://www.prisma.io/docs/reference/api-reference | https://github.com/prisma/prisma/releases |
+| prisma | https://www.prisma.io/docs/orm/reference/prisma-client-reference | https://github.com/prisma/prisma/releases |
 | drizzle-orm | https://orm.drizzle.team/docs/overview | https://github.com/drizzle-team/drizzle-orm/releases |
 | mongoose | https://mongoosejs.com/docs/api.html | https://github.com/Automattic/mongoose/blob/master/CHANGELOG.md |
-| supabase-js | https://supabase.com/docs/reference/javascript | https://github.com/supabase/supabase-js/releases |
+| supabase-js | https://supabase.com/docs/reference/javascript/introduction | https://github.com/supabase/supabase-js/releases |
 
 ## Auth
 
 | Package | API Docs | Changelog |
 |---------|----------|-----------|
-| next-auth | https://authjs.dev/reference | https://github.com/nextauthjs/next-auth/releases |
+| next-auth | https://authjs.dev/reference/overview | https://github.com/nextauthjs/next-auth/releases |
 | clerk | https://clerk.com/docs/reference | https://clerk.com/changelog |
-| firebase-admin | https://firebase.google.com/docs/reference/admin | https://firebase.google.com/support/release-notes/admin |
+| firebase-admin | https://firebase.google.com/docs/reference/admin | https://firebase.google.com/support/release-notes/admin/node |
 
 ## Cloud / Infrastructure
 
@@ -59,7 +59,7 @@ Quick reference for fetching current API docs. Use `fetch_webpage` or browser wi
 |---------|----------|-----------|
 | posthog-js | https://posthog.com/docs/libraries/js | https://github.com/PostHog/posthog-js/blob/main/CHANGELOG.md |
 | @sentry/nextjs | https://docs.sentry.io/platforms/javascript/guides/nextjs/ | https://github.com/getsentry/sentry-javascript/releases |
-| mixpanel | https://developer.mixpanel.com/docs | https://developer.mixpanel.com/changelog |
+| mixpanel | https://docs.mixpanel.com/reference/overview | https://docs.mixpanel.com/changelogs |
 
 ## Frameworks
 
